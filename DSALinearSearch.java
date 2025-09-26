@@ -1,0 +1,29 @@
+public class DSALinearSearch {
+
+    public static void main(String[] args) {
+
+        int nums[] = {5,7,9,11,13};
+        int target = 11;
+        int result = linearSearch(nums , target);
+
+        if(result != -1){
+            System.out.println("Element found at index " +result);}
+        else{
+            System.out.println("Element not found");
+        }
+
+    }
+
+    public static int linearSearch(int[] nums, int target) {
+        int step = 0;
+        for (int i = 0; i < nums.length; i++) {
+            step++;
+            if (nums[i] == target) {
+                System.out.println("No of steps" + step);
+                return i;
+            }
+        }
+        System.out.println("No of steps" + step);
+        return -1;
+    }
+}
